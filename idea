@@ -1,0 +1,20 @@
+
+Interface SUIVI PUBEO
+
+
+Suivi des commandes PUBEO
+
+Ouvrir une Commande (Ref Client et Devis)
+Etat demande client : Devis Signé, Bat Non Validé, Bat Validé
+Etat facture client:  Envoyé, En Attente, Payé
+Etat commande fournisseur : A Faire, Commandé, Validé, En Transit, Reçu
+Etat commande client : En attente, En Prépatation, Envoyé, En Transit, Livré
+Fermer la Commande
+
+- Visualiser les status des commandes
+
+Associer les fournisseurs à un commande (possibilité d'ajouter des fournisseur), peux avoir plusieur fournisseurs
+Associer les fournisseurs (possibilité d'ajouter), peux avoir plusieurs transporteur 
+
+
+Suivi des Factures => pas la peine y'aura un crm un jour?
